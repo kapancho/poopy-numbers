@@ -1,0 +1,16 @@
+
+template class ptr::ptr_t<void*>;
+template class ptr::array_t<void*>;
+template class ptr::array2d_t<void*>;
+
+template class ptr::ptr_t<float>;
+template class ptr::array_t<float>;
+template class ptr::array2d_t<float>;
+
+template class ptr::ptr_t<double>;
+template class ptr::array_t<double>;
+template class ptr::array2d_t<double>;
+
+template class ptr::ptr_t<long double>;
+template class ptr::array_t<long double>;
+template class ptr::array2d_t<long double>;
